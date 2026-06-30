@@ -1,0 +1,184 @@
+# Metadata for Short Work-Week & Temporary Layoffs By Industry And Occupational Group, Quarterly
+---
+Identifier: '0f5e6d1d-ffb5-4861-a7cd-0f94d82cb5dc'
+Name: 'short-work-week-temporary-layoffs-quarterly'
+Title: 'Short Work-Week & Temporary Layoffs By Industry And Occupational Group, Quarterly'
+Description:
+  - 'Source: Labour Market Survey, Manpower Research & Statistics Department, MOM'
+  - ''
+  - 'Short Work-Week are employees whose normal number of working days per week has
+    been temporarily reduced due to lack of work, at any time during the reference
+    period.'
+  - ''
+  - 'Temporary Lay-Offs are employees whose services are suspended temporarily due
+    to lack of work, at any time during the reference period. They may or may not
+    have been paid during this period.'
+  - ''
+  - 'Before 2006, the Labour Market Survey covers private sector establishments each
+    with at least 25 employees. From 2006 onwards, the survey also covers the public
+    sector.'
+  - ''
+  - 'Data are rounded to the nearest 10. Hence, they may not add up to the total.'
+Topics:
+  - 'Economy'
+Keywords:
+  - 'short work week'
+  - 'temporary layoffs'
+Publisher:
+  Name: 'Ministry of Manpower'
+  Admin 1:
+    Name: 'Teo Chee Hao'
+    Department: 'MOM-Manpower Research & Statistics Department'
+    Email: 'teo_chee_hao@mom.gov.sg'
+  Admin 2:
+    Name: 'Samantha Teo'
+    Department: 'MOM-Manpower Research & Statistics Department'
+    Email: 'samantha_teo@mom.gov.sg'
+Sources:
+  - 'Ministry of Manpower'
+License: 'https://data.gov.sg/open-data-licence'
+Frequency: 'Quarterly'
+Coverage: '1998-01-01 to 2022-03-31'
+Last Updated: '2022-06-23T03:03:29.133563'
+Resources:
+  -
+    Identifier: '7df335f2-a205-4165-8507-ea2ca43b72d9'
+    Title: 'Short Work-Week and Temporary Layoffs - Topline'
+    Url: 'https://storage.data.gov.sg/short-work-week-temporary-layoffs-quarterly/resources/short-work-week-and-temporary-layoffs-topline-2022-06-23T03-02-03Z.csv'
+    Format: 'CSV'
+    Coverage: '1998-01-01 to 2022-03-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM ​'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Data are rounded to the nearest 10. Hence, they may not add up to the total.'
+    Last Updated: '2022-06-23T03:02:03.528691'
+    Schema:
+      -
+        Name: 'quarter'
+        Title: 'Quarter'
+        Type: 'datetime'
+        Sub Type: 'quarter'
+        Format: 'YYYY-[Q]Q'
+      -
+        Name: 'total'
+        Title: 'Total'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+      -
+        Name: 'short_work_week'
+        Title: 'Short Work Week'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+      -
+        Name: 'temporary_layoff'
+        Title: 'Temporary Layoff'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'
+  -
+    Identifier: '655a1c84-d371-4fb3-81b1-cf80f65b8052'
+    Title: 'Short Work-Week and Temporary Layoffs by Broad Industry'
+    Url: 'https://storage.data.gov.sg/short-work-week-temporary-layoffs-quarterly/resources/short-work-week-and-temporary-layoffs-by-broad-industry-2022-06-23T03-02-46Z.csv'
+    Format: 'CSV'
+    Coverage: '1998-01-01 to 2022-03-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM ​'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Data are rounded to the nearest 10. Hence, they may not add up to the total.'
+      - ''
+      - 'Data may not be strictly comparable due to the various versions of SSIC coding.'
+    Last Updated: '2022-06-23T03:02:46.901217'
+    Schema:
+      -
+        Name: 'quarter'
+        Title: 'Quarter'
+        Type: 'datetime'
+        Sub Type: 'quarter'
+        Format: 'YYYY-[Q]Q'
+      -
+        Name: 'industry1'
+        Title: 'Industry1'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'total'
+        Title: 'Total'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'
+      -
+        Name: 'short_work_week'
+        Title: 'Short Work Week'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'
+      -
+        Name: 'temporary_layoff'
+        Title: 'Temporary Layoff'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'
+  -
+    Identifier: '64bede5b-353f-4be2-9321-91eadf3f92a2'
+    Title: 'Short Work-Week and Temporary Layoffs by Broad Occupational Group'
+    Url: 'https://storage.data.gov.sg/short-work-week-temporary-layoffs-quarterly/resources/short-work-week-and-temporary-layoffs-by-broad-occupational-group-2022-06-23T03-03-28Z.csv'
+    Format: 'CSV'
+    Coverage: '1998-01-01 to 2022-03-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM ​'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Data are rounded to the nearest 10. Hence, they may not add up to the total.'
+    Last Updated: '2022-06-23T03:03:28.147682'
+    Schema:
+      -
+        Name: 'quarter'
+        Title: 'Quarter'
+        Type: 'datetime'
+        Sub Type: 'quarter'
+        Format: 'YYYY-[Q]Q'
+      -
+        Name: 'occupation1'
+        Title: 'Occupation1'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'total'
+        Title: 'Total'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+      -
+        Name: 'short_work_week'
+        Title: 'Short Work Week'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'
+      -
+        Name: 'temporary_layoff'
+        Title: 'Temporary Layoff'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'No.of Workers'
+        Description: '"-" : Data is negligible or not significant'

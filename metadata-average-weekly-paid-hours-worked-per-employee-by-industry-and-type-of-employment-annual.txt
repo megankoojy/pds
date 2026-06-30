@@ -1,0 +1,212 @@
+# Metadata for Average Weekly Paid Overtime Hours Worked Per Employee By Industry, Annual
+---
+Identifier: '587138c6-bda3-46ad-af90-d5f28cd8d783'
+Name: 'average-weekly-paid-overtime-hours-worked-per-employee-annual'
+Title: 'Average Weekly Paid Overtime Hours Worked Per Employee By Industry, Annual'
+Description:
+  - 'Source: Labour Market Survey, Manpower Research & Statistics Department, MOM'
+  - ''
+  - 'Average Weekly Paid Overtime Hours Worked per Employee refers to the number of
+    hours worked by an employee in excess of the standard hours for which the employees
+    were paid. It excludes overtime hours worked for which "time-off" was granted
+    instead of wage payment.'
+  - ''
+  - 'Before 2006, the Labour Market Survey covers private sector establishments each
+    with at least 25 employees. From 2006 onwards, the survey also covers the public
+    sector.'
+  - ''
+  - 'Annual figures are the simple averages of the figures obtained at quarterly intervals.'
+  - ''
+  - 'Data are rounded to one decimal place.'
+Topics:
+  - 'Economy'
+Keywords:
+  - 'average weekly overtime hours worked'
+  - 'overtime hours worked'
+  - 'paid overtime hours worked'
+  - 'weekly overtime hours worked'
+Publisher:
+  Name: 'Ministry of Manpower'
+  Admin 1:
+    Name: 'Teo Chee Hao'
+    Department: 'MOM-Manpower Research & Statistics Department'
+    Email: 'teo_chee_hao@mom.gov.sg'
+  Admin 2:
+    Name: 'Samantha Teo'
+    Department: 'MOM-Manpower Research & Statistics Department'
+    Email: 'samantha_teo@mom.gov.sg'
+Sources:
+  - 'Ministry of Manpower'
+Source Url: 'http://stats.mom.gov.sg/Pages/Hours-Worked-Summary-Table.aspx'
+License: 'https://data.gov.sg/open-data-licence'
+Frequency: 'Annual'
+Coverage: '1990-01-01 to 2021-12-31'
+Last Updated: '2022-06-23T04:00:17.494835'
+Resources:
+  -
+    Identifier: '1aa31461-d6cd-453d-a556-dcaaf1b4a4f9'
+    Title: 'Average Weekly Paid Overtime Hours Worked per Employee-Topline'
+    Url: 'https://storage.data.gov.sg/average-weekly-paid-overtime-hours-worked-per-employee-annual/resources/average-weekly-paid-overtime-hours-worked-per-employee-topline-2022-03-16T02-51-13Z.csv'
+    Format: 'CSV'
+    Coverage: '1990-01-01 to 2021-12-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Annual figures are the simple averages of the figures obtained at quarterly
+        intervals.'
+      - ''
+      - 'Data are rounded to one decimal place.'
+    Last Updated: '2022-03-16T02:51:13.363588'
+    Schema:
+      -
+        Name: 'year'
+        Title: 'Year'
+        Type: 'datetime'
+        Sub Type: 'year'
+        Format: 'YYYY'
+      -
+        Name: 'overtime_paid_hours'
+        Title: 'Overtime Paid Hours'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'Hours'
+  -
+    Identifier: '2920b834-6079-4a5b-b3f0-26b47b3103b1'
+    Title: 'Average Weekly Paid Overtime Hours Worked per Employee by Industry (Level
+      1)'
+    Url: 'https://storage.data.gov.sg/average-weekly-paid-overtime-hours-worked-per-employee-annual/resources/average-weekly-paid-overtime-hours-worked-per-employee-by-industry-level-1-2022-03-16T02-51-57Z.csv'
+    Format: 'CSV'
+    Coverage: '1990-01-01 to 2021-12-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Annual figures are the simple averages of the figures obtained at quarterly
+        intervals.'
+      - ''
+      - 'Data are rounded to one decimal place.'
+      - ''
+      - 'Data may not be strictly comparable due to the various versions of SSIC coding.'
+    Last Updated: '2022-03-16T02:51:57.168910'
+    Schema:
+      -
+        Name: 'year'
+        Title: 'Year'
+        Type: 'datetime'
+        Sub Type: 'year'
+        Format: 'YYYY'
+      -
+        Name: 'industry1'
+        Title: 'Industry1'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'overtime_paid_hours'
+        Title: 'Overtime Paid Hours'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'Hours'
+  -
+    Identifier: '2a9dc1b8-a704-41f0-8241-a0097afe77fc'
+    Title: 'Average Weekly Paid Overtime Hours Worked per Employee by Industry (Level
+      2)'
+    Url: 'https://storage.data.gov.sg/average-weekly-paid-overtime-hours-worked-per-employee-annual/resources/average-weekly-paid-overtime-hours-worked-per-employee-by-industry-level-2-2022-06-23T03-59-19Z.csv'
+    Format: 'CSV'
+    Coverage: '1990-01-01 to 2021-12-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Annual figures are the simple averages of the figures obtained at quarterly
+        intervals.'
+      - ''
+      - 'Data are rounded to one decimal place.'
+      - ''
+      - 'Data may not be strictly comparable due to the various versions of SSIC coding.'
+    Last Updated: '2022-06-23T03:59:19.955017'
+    Schema:
+      -
+        Name: 'year'
+        Title: 'Year'
+        Type: 'datetime'
+        Sub Type: 'year'
+        Format: 'YYYY'
+      -
+        Name: 'industry1'
+        Title: 'Industry1'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'industry2'
+        Title: 'Industry2'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'overtime_paid_hours'
+        Title: 'Overtime Paid Hours'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'Hours'
+  -
+    Identifier: 'b0c7ac6b-ee11-4701-be79-c57227165414'
+    Title: 'Average Weekly Paid Overtime Hours Worked per Employee by Industry (Level
+      3)'
+    Url: 'https://storage.data.gov.sg/average-weekly-paid-overtime-hours-worked-per-employee-annual/resources/average-weekly-paid-overtime-hours-worked-per-employee-by-industry-level-3-2022-06-23T04-00-16Z.csv'
+    Format: 'CSV'
+    Coverage: '1990-01-01 to 2021-12-31'
+    Description:
+      - 'Source: Labour Market Survey, Manpower Research & Statistics Department,
+        MOM'
+      - ''
+      - 'Before 2006, the Labour Market Survey covers private sector establishments
+        each with at least 25 employees. From 2006 onwards, the survey also covers
+        the public sector.'
+      - ''
+      - 'Annual figures are the simple averages of the figures obtained at quarterly
+        intervals.'
+      - ''
+      - 'Data are rounded to one decimal place.'
+      - ''
+      - 'Data may not be strictly comparable due to the various versions of SSIC coding.'
+    Last Updated: '2022-06-23T04:00:16.255786'
+    Schema:
+      -
+        Name: 'year'
+        Title: 'Year'
+        Type: 'datetime'
+        Sub Type: 'year'
+        Format: 'YYYY'
+      -
+        Name: 'industry1'
+        Title: 'Industry1'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'industry2'
+        Title: 'Industry2'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'industry3'
+        Title: 'Industry3'
+        Type: 'text'
+        Sub Type: 'general'
+      -
+        Name: 'overtime_paid_hours'
+        Title: 'Overtime Paid Hours'
+        Type: 'numeric'
+        Sub Type: 'general'
+        Unit Of Measure: 'Hours'
